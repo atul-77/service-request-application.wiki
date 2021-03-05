@@ -150,4 +150,8 @@ This section shows a user all the queued service request along with their detail
 
 ### 2.9 Use Case Diagram
 
-![Use Case Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/UseCaseDiagram.jpg) 
+![Use Case Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/UseCaseDiagram.jpg)
+
+## Workflow
+
+![Timeline](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/srs.PNG) 

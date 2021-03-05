@@ -152,6 +152,8 @@ This section shows a user all the queued service request along with their detail
 
 ![Use Case Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/UseCaseDiagram.jpg)
 
-## Workflow
+### 2.10 Activity Diagram
+![Activity Diagram](https://github.com/atul-77/service-request-application/blob/main/documentation-assets/activitydiagram.jpg)
+### 2.11 Workflow
 
 ![Timeline](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/srs.PNG) 

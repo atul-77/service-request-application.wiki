@@ -180,9 +180,9 @@ The different Pages  and their Work Flow that we will make in the Application ar
 ### Image Upload Page :
 *Image Upload page is the page in which users can upload the images relevant to the service they need . Users are given an option to either upload the image relevant to their problem or they can directly enter the service they need without specifying the image .
 
-###Book Service Main Page  : 
+### Book Service Main Page  : 
 *It is the page which gives  different options to the users from which he can choose the service person he needs to book . The page will also give suggestion based on the rating of the servicemen as assigned to them by their previous works .
 
-###Feedback Page :
+### Feedback Page :
 *Once a task is done and the problem is sorted , then the user can give his feedback to the service person who visited him . In this way , the quality of work done by visiting serviceman can be improved further with the help of feedback .
 

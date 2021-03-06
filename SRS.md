@@ -165,4 +165,5 @@ This section shows a user all the queued service request along with their detail
 The user interface is quite intuitive and easy to understand. The login page is common for both service-staff and end-users. New end-user can be added using the sign-up page whereas new service-staff can only be added by the admin into the database after verifying the capabilities and qualification of the service staff. The Headers and footers of the web page will contain useful links like Home, about us, FAQ, which user is currently logged in, and the tabs specific to that user.
 
 NOTE: This is only the initial draft. Some fine details might vary in the final web application.
-![loginpage](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/login.png = 400x700)
+
+<img src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/login.png" width="580" height="350"><img src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/signup.png" width="580" height="350">

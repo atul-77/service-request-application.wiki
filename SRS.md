@@ -191,5 +191,3 @@ The different Pages  and their Work Flow that we will make in the Application ar
 
 ### Feedback Page :
 *Once a task is done and the problem is sorted , then the user can give his feedback to the service person who visited him . In this way , the quality of work done by visiting serviceman can be improved further with the help of feedback .
-## Flow Diagram
-![Flow_Diagram](https://user-images.githubusercontent.com/69068363/110202769-e5c1b600-7e90-11eb-8290-512e1cff455f.png)

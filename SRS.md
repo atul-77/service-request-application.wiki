@@ -1,6 +1,14 @@
 # Software Requirement Specification Document
-
 ---
+## Index
+### 1 [Introduction](#introduction)
+### 2 [Diagrams](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/wiki/SRS#2-diagrams-1)
+### 3 [Software Stack](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/wiki/SRS#3-software-stack-1)
+### 4 [Specific System Features and Requirements](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/wiki/SRS#4-specific-system-features-and-requirements-1)
+### 5 [Assumptions, Dependencies and Constraints](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/wiki/SRS#5-assumptions-dependencies-and-constraints-1)
+### 6 [User Description](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/wiki/SRS#6-user-description-1)
+### 7 [Workflow](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/wiki/SRS#7-workflow-1)
+### 8 [Individual Contributions](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/wiki/SRS#8-individual-contributions-1)
 
 ## 1. Introduction
 
@@ -180,7 +188,7 @@ Any SQL based database would serve the database requirements for the project. Th
 
 The database would roughly require 3 separate modules and the interactions between them. These are the end-users, service requests and the service people. The database for the end-users would record the user details, like name, phone number and address. The database for the service people would record their name, phone number, service-type and their overall rating. And the service request database would contain the requests and their associated feedback. Auxiliary databases would be added to support the 3 main tables. 
 
-![ER Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ERdiagram.jpg)
+![ER Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ERD.jpg)
 
 **ER Diagram**
 
@@ -210,3 +218,28 @@ Each service-staff will have their own login credentials. They will be able to s
 ### 7.2. Work Breakdown Structure
 
 ![Work breakdown structure](https://user-images.githubusercontent.com/69068363/110204069-245a6f00-7e97-11eb-84b3-f2b8123789dc.jpg)
+
+## 8. Individual Contributions
+#### 8.1 Atul Kumar Tiwari
+##### Work Done:
+* Block Diagram
+* Software Stack
+* Functional requirements
+* Interface requirements
+* ER diagram
+#### 8.2 Navtejpreet Singh
+#### 8.3 Sakshay Mahna
+##### Work Done:
+
+- Dataflow Diagram
+- Non Functional Requirements
+- Software System Attributes
+- Database Requirements
+
+##### Work not Done:
+
+Everything else!
+
+#### 8.4 Samreet Singh Dhami
+#### 8.5 Ujjwal Yadav
+---

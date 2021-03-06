@@ -166,9 +166,13 @@ The user interface is quite intuitive and easy to understand. The login page is 
 
 NOTE: This is only the initial draft. Some fine details might vary in the final web application.
 
-<img src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/login.png" width="580" height="350">
-<img src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/signup.png" width="580" height="350">
-<img src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/myRequests.png" width="580" height="350">
+<img title="login page for end-users and service-staff" src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/login.png" width="580" height="350">
+<img title="Signup page for end-users" src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/signup.png" width="580" height="350">
+<img title="Requests page for end-users" src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/myRequests.png" width="580" height="350">
+<img title="creating new service request by end-user" src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/newRequest.png" width="580" height="350">
+<img title="accepting requests by service-staff" src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/staff-AcceptRequests.png" width="580" height="350">
+<img title="Viewing Pending requests with details by service-staff" src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/staff-PendingRequests.png" width="580" height="350">
+<img title="Viewing completed requests by service-staff" src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/staff-CompletedRequests.png" width="580" height="350">
 
 ## Work Flow Management(Page Details)
 The different Pages  and their Work Flow that we will make in the Application are:

@@ -167,3 +167,22 @@ The user interface is quite intuitive and easy to understand. The login page is 
 NOTE: This is only the initial draft. Some fine details might vary in the final web application.
 
 <img src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/login.png" width="580" height="350"><img src="https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/signup.png" width="580" height="350">
+
+## Work Flow Management(Page Details)
+The different Pages  and their Work Flow that we will make in the Application are:
+
+### User Page:
+ *It is the first page that appears when we use the application . It has the options of signin / login . New users can sign in by entering their details, while existing users can login with their existing credentials .
+
+### Login/Sign In Page:
+ *Login / Sign In page gives the users access to the application . The login credentials are verified with the data stored in the users database and if they are correct , then the users are granted access to the portal.
+
+### Image Upload Page :
+*Image Upload page is the page in which users can upload the images relevant to the service they need . Users are given an option to either upload the image relevant to their problem or they can directly enter the service they need without specifying the image .
+
+###Book Service Main Page  : 
+*It is the page which gives  different options to the users from which he can choose the service person he needs to book . The page will also give suggestion based on the rating of the servicemen as assigned to them by their previous works .
+
+###Feedback Page :
+*Once a task is done and the problem is sorted , then the user can give his feedback to the service person who visited him . In this way , the quality of work done by visiting serviceman can be improved further with the help of feedback .
+

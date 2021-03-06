@@ -7,10 +7,10 @@
 For different services that we avail in our day to day lives , ranging from an electrician to plumber to carpenter , we have to approach different people and places. We need to find out people who offer a particular type of service in the market and approach them to get our work done. This is a very time consuming and hectic process as we have to deal with a lot of people. To save our time and improve efficiency , we want to develop software which brings these services to our doorstep via a single platform , without having to visit different platforms and sites to get our work done. We also facilitate the management of the entire workflow of the complaints through this portal . The application would be such that it would combine all the agents and stakeholders varying from user to technicians(who solve complaints) into a single thread to make the process easy . This would not only help the end users to get their complaints sorted , but would also help the service providers to find work easily by simply registering themselves in the system. By this we mean that , the customer can raise complain , track the status of the raised complaints , get them sorted and provide feedback through this application. 
 ### 1.2.System Overview
 This application will function in such a way such that when a user needs something to be repaired , he can upload the photo of the defective object in the system and  the system predicts which type of service is needed . For example - when a user uploads a photo of the broken tap on the system , then the system predicts that a plumber is needed , and give out a list of plumbers registered with the system to do the repairing and fix the problem. 
-## Overall Description
-## High- and low-level|Overall description
+#### Overall Description
+### 1.3 High- and low-level|Overall description
 Requirements specification overview of the entire website is described in this section. The website will be discussed in this context to show how users will interact with it, what features and functions will be available and introduce the overall functionality of it. This will also describe what type of users can use the system and the functionalities, which will be available for them. 
-### Product requirements document|Product perspective
+### 1.4 Product requirements document|Product perspective
 Website can be accessed by any user via internet. It will have two interfaces, one for common users and one for service providers. Both type of users will require credentials like phone number (verified by OTP) to login into the system.
 #### Interface (computing)|System Interfaces
 #### User interfaces
@@ -23,15 +23,15 @@ The only software required to use the website is a modern web browser.
 No specific hardware interface as it is a web application. The device used to open the website should be connected to the internet.
 #### Computer memory|Memory constraints
 None
-### Design constraints
+### 1.4 Design constraints
 There are no specific design constraints except for constraints in developing the website using SQL server and mentioned framework.
 #### Site adaptation requirements
 The website would run on every platform having a modern browser that can be run on any operating system; so it does not need any adaptation to a particular
 platform.
-### Product functions
+### 1.5 Product functions
 With the web application, the users will be first logged in to the home page from where they can navigate to new request, feedbacks, request-status and past completed requests. After uploading the photograph, the users will be automatically prompted the concerned department, which the user can verify or select some other if the prediction by the system is not correct. Once the department of the required service is selected the request is forwarded to all the service-staff of the same department, which they can either accept or decline. As soon as one of the service-staff accepts the request the corresponding request will cease to be visible to other service-staff. The service-staff can, after the day of the appointment, choose to close the issue or continue if another appointment is needed. The user can give rating/feedback to the overall experience of the process.
 
-### User characteristics
+### 1.6 User characteristics
 There are 3 types of users of the system-
 1. Users
 2. service-staff
@@ -43,7 +43,7 @@ Each service-staff will have their own login credentials. They will be able to s
 
 Admin will oversee the proper functioning of all processes. Admin will be able to all requests(pending, accepted/rejected and completed). Admin will also be able to see the feedback/rating given by users to all service-staff. Admin also has the power to add/remove new service-staff to the record.
 
-### Constraints, assumptions and dependencies
+### 1.7 Constraints, assumptions and dependencies
 * As there are a huge number of services available in the market, we wish to bring some of the most frequently requested ones onto the web application. For starters, we wish to include two departments of services, plumbing and electrical departments. More departments might also be added once we get the basic functionality up and running.
 * Also, for each department class, as the number of objects, say for the electrical department, the user can upload a huge variety of images like iron, fan, light, electric motor, television, microwave oven etc. prediction of all these might be a tedious task. Thus, we'll first to develop models with a limited number of objects for automatic detection. 
 

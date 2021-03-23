@@ -3,7 +3,7 @@ The goal of LLD or a low-level design document (LLDD) is to give the internal lo
 
 A good low-level design document makes the program easy to develop when the proper analysis is utilized to create a low-level design document. The code can then be developed directly from the low-level design document with minimal debugging and testing. Other advantages include lower cost and easier maintenance.
 # 2. Class Diagram
-![Class Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ClassDiagram.png)
+![Class Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ClassDiagram(Finarr).png)
 
 ## User
 The attributes associated with the user are the following:

@@ -16,14 +16,14 @@ The attributes associated with user are following:
 * ChangeDetails() -- This functions is required to change details associated with a user , for example if a user changes his location , then he needs to update his Address.
 
 ## Customer
-The extra attributes associated with a customer in addition to the attributes of User are following:
+The Customer Class is derived from the User Class .The extra attributes associated with a customer in addition to the attributes of User are following:
 * Booked Request List()-- It shows the list of all the requests booked by a customer.
 * AddRequest() --This function is used to add a new request. Request is added by uploading the image of an object and then confirming the predicted request.
 * CancelRequest(id) -- It is used to cancel an existing booked request.The id of the request to be cancelled is passed as parameter in the function.
 * PayRequest(id) -- It is used to pay for a completed request .The user can pay by specifying the id of the request to be paid.
 
 ## Staff
-The extra attributes associated with a staff member in addition to the attributes of User are following:
+The Staff Class is derived from the User Class .The extra attributes associated with a staff member in addition to the attributes of User are following:
 * Department -- It is the type of service offered by a service person , for example -- electrician , plumber etc.
 * Rating -- Rating depends upon the feedback given by the users who booked a service for a service person . The rating acts like a recommendation system , with the help of which a user can make his choices.
 * AcceptedRequestList()-- It is the list of all the requests accepted by a service person.

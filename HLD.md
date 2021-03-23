@@ -6,7 +6,7 @@ This application will function in such a way such that when a user needs some se
 ### 2. Aim of the Project
 With the web application, the users will be first logged in to the home page from where they can navigate to new request, feedbacks, request-status and past completed requests. After uploading the photograph, the users will be automatically prompted the concerned department, which the user can verify or select some other if the prediction by the system is not correct. Once the department of the required service is selected the request is forwarded to all the service-staff of the same department, which they can either accept or decline. As soon as one of the service-staff accepts the request the corresponding request will cease to be visible to other service-staff. The service-staff can, after the day of the appointment, choose to close the issue or continue if another appointment is needed. The user can give rating/feedback to the overall experience of the process.
 
-- Use case Diagram:
+### Use case Diagram:
 ![UCD](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/UseCaseDiagram.jpg)
 ### 3. General Description:
 
@@ -20,7 +20,7 @@ The Service Request Application will be comprised of several different component
 - Automated interfacing with the database behind the scenes will be either Python.
 - DHCP assigns IP addresses.
 
-## ER Diagram:
+### ER Diagram:
 ![ERDiagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ERD.jpg)
 - Data Flow Diagram
 ![Data Flow Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/dataflow-diagram.png) 

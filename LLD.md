@@ -57,7 +57,9 @@ This class has the following attributes and functions:
 * getFrom() -- retrieves the username of the person who got made the payment.
 * getTo()  -- retrieves the username of the person to whom the payment was made.
 
+### Activity Diagram
 
+ [!activity](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/acitvitydia.png)
 
 # 3.Modules
 The entire project has been divided into the following modules for easy understanding.

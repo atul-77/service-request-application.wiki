@@ -43,7 +43,8 @@ A redundant database server will be implemented so that if the main database ser
 - A trigger being used on the main database where all data is automatically copied to the secondary database.
 #### 4.9 Maintainability
 Very little maintenance should be required for this setup. An initial configuration will be the only system required interaction after the system is put together. The only other user maintenance would be any changes to settings after setup, and any specified special cases where user settings or history need to be changed.  Physical maintenance on the system parts may be required and would result in temporary loss of data or the Internet. Upgrades hardware and software should have little effect on this project but may result in downtime.
-#### 4.10 Application compability 
+#### 4.10 Application compatibility
+As different components are written in Django server-side code with Model-View-Template(MVT) style compatibility will be taken care of easily. Each module will have its own set of task clearly defined.
 #### 4.Data Flow Diagram:
 ![Data Flow Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/dataflow-diagram.png) 
 ### System Requirements:

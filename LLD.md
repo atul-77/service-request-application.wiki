@@ -59,7 +59,7 @@ This class has the following attributes and functions:
 
 ### Activity Diagram
 
- [!activity](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/acitvitydia.png)
+ ![activity](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/acitvitydia.png)
 
 # 3.Modules
 The entire project has been divided into the following modules for easy understanding.

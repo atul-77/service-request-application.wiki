@@ -1,0 +1,40 @@
+# 1.Introduction
+The goal of LLD or a low-level design document (LLDD) is to give the internal logical design of the actual program code. Low-level design is created based on the high-level design. LLD describes the class diagrams with the methods and relations between classes and program specs. It describes the modules so that the programmer can directly code the program from the document.
+
+A good low-level design document makes the program easy to develop when proper analysis is utilized to create a low-level design document. The code can then be developed directly from the low-level design document with minimal debugging and testing. Other advantages include lower cost and easier maintenance.
+# 2.Modules
+The entire project has been divided into following modules for easy understanding .
+## 2.1.Registration for end Users and Service Staff Module
+* A new End User who wants to book a service or a new service person who wants to be part of the service staff  on the application will first need  to register . As we will visit the web application , there will be a link to the Registration Page . New user has to go to that page and register himself by entering the required details. These details will be stored in the database of End User/Service Staff and will be used further to use the application . 
+As the details are entered and the registration process is completed a User ID and Password is generated for logging into the system . The User ID is unique , which is necessary to manage every user easily. The uniqueness of User ID can be ensured by a number of ways one of them being by using the timestamp(concatenation of date, time and year) of registration as the ID . We have used simple SQL Queries to insert the details entered into the databases. We also ensure that there are no duplicate users by checking that an email ID during Sign Up is not present in the database as the ID of a previous employee. 
+As there are two types of Users , before registering the user will have to select one of the two profiles to register which are:
+* The service staff: They will have to register by filling a form and then need to get verified after background checks and interviews. Then a username and password will be generated for them.
+* The users: They will need to fill the form asking about their address, mobile no., Name and then a username and password will be generated for them.
+
+## 2.2.Login Module
+* The user enters the User ID and password generated during the registration to login to the application . The login details are matched with the existing records , and if they are found correct , the user is allowed further access . 
+Both service-staff and User can log in.
+* Input: Username and password generated while registering
+* Output: Confirmation of credential will allow users to access the website and access the features.
+
+## 2.3.Search Service Module
+* User uploads the image of the service he wants to avail .By using the Image Recognitions Algorithms , we predict a service with the help of the uploaded image. We are using some of the basic and limited amount of services , which can be booked through the portal . To predict a type of service with the help of an uploaded image , we first need to train the model for every type of service that would be provided through the application . To train the model , we will feed a number of images of every service provided in the system . Now when a user will upload an image ,the algorithm will match it to images stored for every type of service. The algorithm predicts the closest matched service as the required service for the uploaded photo.
+Only users can search for services provided.
+* Input: Search Parameter i.e. the image
+* Output: The software will intelligently identify the issue, locality and accordingly allocate service staff required to resolve the issue.
+
+## 2.4.Add Booking Module
+Only users can add a booking.
+* Input: Enter the details of the booking such as: phone, address. After that user is prompted for advance payment to book the service. 
+* Output: Message of success/failure of the requested booking. If successful a booking number will be generated and given to the user.
+
+## 2.5.Cancel Booking Module
+Both service-staff and User can cancel a booking from their end.
+* Input: Enter the booking number.
+* Output: Confirmation message of the booking.
+
+## 2.6.Manage Booking by Admin
+* Reassigning service-staff if cancelled by them. 
+* Updating booking details
+
+

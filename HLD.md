@@ -20,7 +20,7 @@ The Service Request Application will be comprised of several different component
 - Automated interfacing with the database behind the scenes will be either Python.
 - DHCP assigns IP addresses.
 
-- ER Diagram:
+## ER Diagram:
 ![ERDiagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ERD.jpg)
 - Data Flow Diagram
 ![Data Flow Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/dataflow-diagram.png) 

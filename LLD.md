@@ -105,3 +105,5 @@ The payment module is useful for keeping track of payment done in favour of the 
 ## 3.8 Data Flow Diagram
 - ![DFD](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/dataflow-diagram.png)
 
+## 3.9 Deployment Diagram
+- !(https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/deploymentDiagram.png)

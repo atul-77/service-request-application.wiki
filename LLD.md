@@ -5,7 +5,7 @@ A good low-level design document makes the program easy to develop when proper a
 # 2.Modules
 The entire project has been divided into following modules for easy understanding .
 ## 2.1. Class Diagram
-- ![Class Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/UML%20class(1).png)
+![Class Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/UML%20class(1).png)
 ## 2.1.Registration for end Users and Service Staff Module
 * A new End User who wants to book a service or a new service person who wants to be part of the service staff  on the application will first need  to register . As we will visit the web application , there will be a link to the Registration Page . New user has to go to that page and register himself by entering the required details. These details will be stored in the database of End User/Service Staff and will be used further to use the application . 
 As the details are entered and the registration process is completed a User ID and Password is generated for logging into the system . The User ID is unique , which is necessary to manage every user easily. The uniqueness of User ID can be ensured by a number of ways one of them being by using the timestamp(concatenation of date, time and year) of registration as the ID . We have used simple SQL Queries to insert the details entered into the databases. We also ensure that there are no duplicate users by checking that an email ID during Sign Up is not present in the database as the ID of a previous employee. 

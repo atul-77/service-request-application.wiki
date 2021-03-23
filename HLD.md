@@ -18,11 +18,29 @@ The Service Request Application will be comprised of several different component
 - The project will have a backend that is DB SQLite based. The actual framework used is Django.
 - Interfacing on the user’s web browser will be done using Bootstrap.  It can connect to the database and parse it into viewable HTML code.
 - Automated interfacing with the database behind the scenes will be either Python.
-- DHCP assigns IP addresses.
 
-### ER Diagram:
+
+### 4.High Level Design Details:
+
+#### 4.1 ER Diagram:
 ![ERDiagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ERD.jpg)
-### Data Flow Diagram:
+#### 4.2 Files
+This product will not use a large number of files. A file will be used to store all of the usernames and passwords and all other attributes specified for those users.  This file will be accessed at login.  It can be modified by the administrator at any time.  Another file will store the database.  This file will be accessed and modified by all users with proper permissions only.
+#### 4.3 User interfaces
+The user interface is a very simple layout with little to no graphics.  It will display information very clearly for the user and will primarily output information to the user through HTML pages (Made using Bootstrap).  Admin screens are used mainly for data/settings change via the inbuilt Django admin.  Screen shots have been provided in the SRS to demonstrate the user/ Staff interface and more details.
+#### 4.4 Error handling
+Should errors be encountered, an explanation will be displayed as to what went wrong. An error will be defined as anything that falls outside the normal and intended usage.
+#### 4.5 Interfaces
+There are two main interfaces for this project.  First, the customer interface, which consists of the request page with a photo upload option, previous bookings to see the history, request booking for any new request and a payment page. Second is the interface for the staff who can view their dashboard with incoming request and can choose to accept/deny any request.
+#### 4.6 Performance
+Performance is going to be very important for this project. For everything to run smoothly for this project, we are using bootstrap HTML for the frontend with a Django Backend. This project is likely to be lightweight when it comes to processor use. The database server will need to keep up with all database requests and transactions.
+#### 4.7 Security
+Because security is one of the key aspects of this project, we use Django's session-based authentication system and will use OTP to login and signup. A username and password will be required to log into an administrative interface and database too.  All data will be sent in with help of Django serializer. 
+#### 4.8 Reliability
+
+#### 4.9 Maintainability
+#### 4.10 Application compability 
+#### 4.Data Flow Diagram:
 ![Data Flow Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/dataflow-diagram.png) 
 ### System Requirements:
 - Operating System: All Linux based distributions, Windows 10, Mac OSx

@@ -6,6 +6,14 @@ A good low-level design document makes the program easy to develop when proper a
 The entire project has been divided into following modules for easy understanding .
 ## 2.1. Class Diagram
 ![Class Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ClassDiagram.png)
+### User
+The attributes associated with user are following:
+* Username -- It is a string of characters that is unique and used to identify a user registered with the application.
+* Password -- Password is maintained to ensure safety and security of the user account. It is a string of characters set by the user , required during login.
+* Email -- It is required to communicate any message related to service delivery or booking to the existing users of the application.
+* Address -- It stores the address of the user , which is required while booking a service.
+* IsCustomer -- It is a variable which identifies the type of User -- whether the user is a customer or a service person. 
+* ()GetDetails -- This function refers to getting the details like Address, Email , Location etc. from the user while registering 
 ## 2.1.Registration for end Users and Service Staff Module
 * A new End User who wants to book a service or a new service person who wants to be part of the service staff  on the application will first need  to register . As we will visit the web application , there will be a link to the Registration Page . New user has to go to that page and register himself by entering the required details. These details will be stored in the database of End User/Service Staff and will be used further to use the application . 
 As the details are entered and the registration process is completed a User ID and Password is generated for logging into the system . The User ID is unique , which is necessary to manage every user easily. The uniqueness of User ID can be ensured by a number of ways one of them being by using the timestamp(concatenation of date, time and year) of registration as the ID . We have used simple SQL Queries to insert the details entered into the databases. We also ensure that there are no duplicate users by checking that an email ID during Sign Up is not present in the database as the ID of a previous employee. 

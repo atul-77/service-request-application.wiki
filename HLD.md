@@ -20,7 +20,7 @@ The Service Request Application will be comprised of several different component
 - Automated interfacing with the database behind the scenes will be either Python.
 
 
-### 4.High Level Design Details:
+### 4. High-Level Design Details:
 
 #### 4.1 ER Diagram:
 ![ERDiagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ERD.jpg)
@@ -37,8 +37,12 @@ Performance is going to be very important for this project. For everything to ru
 #### 4.7 Security
 Because security is one of the key aspects of this project, we use Django's session-based authentication system and will use OTP to login and signup. A username and password will be required to log into an administrative interface and database too.  All data will be sent in with help of Django serializer. 
 #### 4.8 Reliability
-
+A redundant database server will be implemented so that if the main database server stops responding or gets erased, we can restore the live server. We can achieve the proposed by one of the following methods:
+- Uploading/updating to both servers.
+- A full periodic backup for the entire database.
+- A trigger being used on the main database where all data is automatically copied to the secondary database.
 #### 4.9 Maintainability
+Very little maintenance should be required for this setup. An initial configuration will be the only system required interaction after the system is put together. The only other user maintenance would be any changes to settings after setup, and any specified special cases where user settings or history need to be changed.  Physical maintenance on the system parts may be required and would result in temporary loss of data or the Internet. Upgrades hardware and software should have little effect on this project but may result in downtime.
 #### 4.10 Application compability 
 #### 4.Data Flow Diagram:
 ![Data Flow Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/dataflow-diagram.png) 

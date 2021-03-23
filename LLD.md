@@ -101,5 +101,5 @@ The payment module is useful for keeping track of payment done in favour of the 
 * End-users, service-staff and admin all can view the details of the payment using the transaction ID.
 
 ## 3.8 Data Flow Diagram
--[!dfd](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/dataflow-diagram.png)
+- [!dfd](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/dataflow-diagram.png)
 

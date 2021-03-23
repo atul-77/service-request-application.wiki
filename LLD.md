@@ -46,6 +46,18 @@ The attributes and functions associated with the request class are:
 * getCost() -- It is a getter function to retrieve the amount to be paid for the service.
 * setIsPaid() -- sets the value of the booleon value to true if paid.
 * ChangeCompleted() -- sets the booleon value once the request is closed.
+### Payment
+This class has the following attributes and functions:
+* transactionID -- It is a unique string identifying each transaction also is the primary for each payment
+* fromUsername -- denotes the unique username of the person who paid the amount
+* toUsername -- denotes the unique username of the person whom the payment was made.
+* amount -- denotes the exact value of the payment in INR.
+* time -- denotes the exact date and time when transaction was made.
+* getamount() -- getter function for amount.
+* getFrom() -- retrieves the username of the person who got made the payment.
+* getTo()  -- retrieves the username of the person to whom the payment was made.
+
+
 
 # 3.Modules
 The entire project has been divided into the following modules for easy understanding.
@@ -83,5 +95,8 @@ Both service-staff and User can cancel a booking from their end.
 * Reassigning service-staff if cancelled by them. 
 * Updating booking details
 
-
+## 3.7.Payment Module
+The payment module is useful for keeping track of payment done in favour of the service requested.
+* End-users can pay for the requested service using this module and get a unique transaction ID.
+* End-users, service-staff and admin all can view the details of the payment using the transaction ID.
 

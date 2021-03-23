@@ -32,6 +32,21 @@ The Staff Class is derived from the User Class .The extra attributes associated 
 * CompletesRequest(id) -- This function is called when the serviceman completes an accepted request with ID 'id'.
 * ReceiveMoney(id) -- This function is called when a customer pays for a completed request . The money is received using the id of the completed request.
 
+### Request
+The attributes and functions associated with the request class are:
+* id - Uniquely identifies each request. This request number can be used for payments, cancelling, getting status, etc.
+* customerUsername -- It denotes the unique username of the customer who requested the particular request of service.
+* staffUsername -- It denotes the unique username of the service-staff person who is assigned to catering to the service.
+* Cost -- It denotes the amount in INR currency to be paid for the service.
+* isPaid -- It denotes whether payment by the end-user requesting the service has been done or not.(default='false')
+* department -- It denotes the department corresponding to the service e.g. electrical, plumbing.
+* Completed -- It is a boolean value denoting whether the service request is closed or still in progress.
+* Rating -- Denotes the rating given to the overall user experience and service staff by the end user after the completion of the service.
+* feedback -- It is a string containing remarks and experience of the user as feedback for the system.
+* getCost() -- It is a getter function to retrieve amount to be paid for the service.
+* setIsPaid() -- sets the value of the booleon value to true if paid.
+* ChangeCompleted() -- sets the booleon value once the request is closed.
+
 # 3.Modules
 The entire project has been divided into following modules for easy understanding .
 

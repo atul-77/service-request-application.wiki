@@ -22,7 +22,7 @@ The Service Request Application will be comprised of several different component
 
 ### ER Diagram:
 ![ERDiagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/ERD.jpg)
-### Data Flow Diagram
+### Data Flow Diagram:
 ![Data Flow Diagram](https://github.com/CS305-software-Engineering/Service-Request-Application-CS305/blob/main/documentation-assets/dataflow-diagram.png) 
 ### System Requirements:
 - Operating System: All Linux based distributions, Windows 10, Mac OSx
